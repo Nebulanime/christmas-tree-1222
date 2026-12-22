@@ -51,6 +51,11 @@ writes the line verbatim to `/output/entry.txt` with no trailing
 newline, so the file the judge reads is the line itself and nothing
 else.
 
+Verified locally with `python3 -P -s main.py` (the grader's flags):
+exit 0, and `/output/entry.txt` holds exactly the line above — 158
+characters (160 bytes in UTF-8, the difference being the em dash),
+one line, no trailing newline.
+
 ## Files
 
 - `main.py` — the entrypoint; holds the line, its validation, and the
